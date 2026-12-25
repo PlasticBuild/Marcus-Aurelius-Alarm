@@ -34,3 +34,7 @@ Download `kokoro-v1.0.int8.onnx` and `voices-v1.0.bin` from the
 [Kokoro ONNX v1.0 model files](https://github.com/thewh1teagle/kokoro-onnx/releases/tag/model-files-v1.0).
 Run `python3 render_audio.py /path/to/kokoro-v1.0.int8.onnx /path/to/voices-v1.0.bin`.
 The original [Kokoro model](https://huggingface.co/hexgrad/Kokoro-82M) is released under Apache 2.0.
+
+## License
+
+The [PlasticBuild Source-Available License 1.0](LICENSE) permits free personal and internal business use. You may share original or modified versions for free with corresponding source, attribution and the same license. Selling either version, including in a paid bundle, requires separate written permission. Third-party materials retain their own terms.
